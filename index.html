@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <div class="form-header">
+        <h2>Create Account</h2>
+        <p>Please fill in the details below to register</p>
+        </div>
+
+        <label for="username">Username:</label>
+        <br>
+        <input class="username" type = "text" placeholder="username">
+
+        <br>
+        <br>
+
+        <label for="email">Email:</label>
+        <br>
+        <input class="email" type = "email" placeholder="email">
+
+        <br>
+        <br>
+
+        <label for="password">Password:</label>
+        <br>
+        <input class="password" type = "password" placeholder="password">
+
+        <br>
+        <br>
+
+        <label for="age">Age:</label>
+        <br>
+        <input class="age" type = "number" placeholder="age">
+
+        <br>
+        <br>
+
+        <label for="country">Country:</label>
+        <br>
+        
+        <select class="country" name="" value="country" id="country">
+            <option value="" disabled selected>Choose your country:</option>
+            <option value="Azerbaijan">Azerbaijan</option>
+            <option value="USA">USA</option>
+            <option value="Spain">Spain</option>
+            <option value="France">France</option>
+            <option value="Italy">Italy</option>
+            <option value="China">China</option>
+            <option value="Korea">Korea</option>
+        </select>
+
+        <br>
+        <br>
+
+        <label for="">Gender:</label>
+        <br>
+        <input type="radio" name="gender" value="male" id="male"> 
+        <label for="male">Male</label>
+        <br>
+        <input type="radio" name="gender" value="female" id="female"> 
+        <label for="female">Female</label>
+        
+        <br>
+        <br>
+
+        <label for="">Choose your hobbies:</label>
+        <br>
+        
+        <input type="checkbox" id="coding" name="hobbies" value="coding">
+        <label for="coding">Coding</label><br>
+        
+        <input type="checkbox" id="sports" name="hobbies" value="sports">
+        <label for="sports">Sports</label><br>
+        
+        <input type="checkbox" id="music" name="hobbies" value="music">
+        <label for="music">Music</label><br>
+
+        <input type="checkbox" id="reading" name="hobbies" value="reading">
+        <label for="reading">Reading</label><br>
+
+        <input type="checkbox" id="walking" name="hobbies" value="walking">
+        <label for="walking">Walking</label><br>
+
+        <input type="checkbox" id="other" name="hobbies" value="other">
+        <label for="other">Other</label><br>
+
+
+        <br>
+        <br>
+        <button type = "submit">send</button> 
+    </form>
+    
+
+
+    <script src="script.js"></script>
+</body>
+</html>
